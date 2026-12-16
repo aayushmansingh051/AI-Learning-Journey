@@ -1,0 +1,18 @@
+[project]
+name = "ai-learning"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "groq>=1.7.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
+
+[tool.uv.workspace]
+members = [
+    "week1/day2",
+    "week1/day3",
+    "week1/day4",
+    "week1/day5_Resume_proj/day5_Resume_proj",
+    "week2/day7/day7",
+]
