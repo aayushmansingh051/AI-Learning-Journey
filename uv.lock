@@ -5,9 +5,11 @@ requires-python = ">=3.11"
 [manifest]
 members = [
     "ai-learning",
+    "day11",
     "day2",
     "day3",
     "day4",
+    "day9",
 ]
 
 [[package]]
@@ -59,6 +61,21 @@ wheels = [
 ]
 
 [[package]]
+name = "day11"
+version = "0.1.0"
+source = { editable = "week3/day11" }
+dependencies = [
+    { name = "groq" },
+    { name = "python-dotenv" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "groq", specifier = ">=1.7.0" },
+    { name = "python-dotenv", specifier = ">=1.2.4" },
+]
+
+[[package]]
 name = "day2"
 version = "0.1.0"
 source = { editable = "week1/day2" }
@@ -102,6 +119,21 @@ dependencies = [
 requires-dist = [
     { name = "groq", specifier = ">=1.7.0" },
     { name = "pydantic", specifier = ">=2.14.4" },
+    { name = "python-dotenv", specifier = ">=1.2.4" },
+]
+
+[[package]]
+name = "day9"
+version = "0.1.0"
+source = { editable = "week2/day9" }
+dependencies = [
+    { name = "groq" },
+    { name = "python-dotenv" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "groq", specifier = ">=1.7.0" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
 ]
 
